@@ -1,6 +1,6 @@
 #!/bin/bash
 
-MAC="D4:E9:F4:B1:57:62"
+MAC="<MAC>"
 
 while IFS= read -r word; do
     # Convert word to hex
