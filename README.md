@@ -21,4 +21,3 @@ Linux with BlueZ (`gatttool`, `bluetoothctl`), a Bluetooth adapter, an ESP32 fla
 ## Disclaimer
 For use against your own CTF hardware only.
 
-Tested against ble_ctf_infinity at commit <hash>.
