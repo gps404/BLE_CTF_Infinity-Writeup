@@ -2,7 +2,7 @@
 # Vary one byte at a time in AABBCCDDEEFF, watch for a response that
 # ISN'T a plain echo of what we sent.
 
-MAC="D4:E9:F4:B1:57:62"
+MAC="<MAC>"
 BASE=(AA BB CC DD EE FF)
 
 for pos in 0 1 2 3 4 5; do
