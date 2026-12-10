@@ -16,7 +16,9 @@ Linux with BlueZ (`gatttool`, `bluetoothctl`), a Bluetooth adapter, an ESP32 fla
 ## Usage
 1. Set `MAC` at the top of each script to your ESP32's address.
 2. Navigate to the flag's server first (see the writeup).
-3. Run the script, e.g. `./flag4.sh`.
+3. Make the scripts executable:
+   chmod +x flag4.sh flag5_brute.sh flag8.sh
+4. Run the script, e.g. `./flag4.sh`.
 
 ## Disclaimer
 For use against your own CTF hardware only.
